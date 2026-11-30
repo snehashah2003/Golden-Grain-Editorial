@@ -1,0 +1,1 @@
+Open index.html in Live Server. Six pages share style.css and script.js. Set WhatsApp, phone, email and address in config.js. Customer must send the WhatsApp message manually. All photographs are AI-generated illustrative scenes; business details and product offerings require confirmation. Social links are placeholders.

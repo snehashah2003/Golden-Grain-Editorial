@@ -1,0 +1,1 @@
+Add your own licensed JPG photographs here: hero.jpg, factory.jpg, machinery.jpg, paddy.jpg, sorting.jpg, rice-packaging.jpg, warehouse.jpg, basmati-rice.jpg, jeera-masino-rice.jpg, sona-masoori-rice.jpg, brown-rice.jpg, broken-rice.jpg, rice-bran.jpg.
